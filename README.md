@@ -1,23 +1,23 @@
-# 🌐 Animated Portfolio Website
+#  Animated Portfolio Website
 
 A sleek, responsive, and fully customizable **animated portfolio website** built using **React.js** and **Tailwind CSS**
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
-- ⚛️ React.js
-- 🎨 Tailwind CSS
-- 💾 Vercel(for deployment)
+-  React.js
+-  Tailwind CSS
+-  Vercel(for deployment)
 
-## 📁 Features
+##  Features
 
-- Responsive design for all screen sizes 📱💻
-- Smooth scroll and animation effects ✨
-- Clean and modular React components 🧩
-- Easy to customize with Tailwind utility classes 🎯
-- Professional sections: About, Skills, Projects, Contact, etc. 👨‍💻
+- Responsive design for all screen sizes 
+- Smooth scroll and animation effects 
+- Clean and modular React components 
+- Easy to customize with Tailwind utility classes 
+- Professional sections: About, Skills, Projects, Contact, etc. 
 
 
-## 🧑‍💻 How to Use
+##  How to Use
 
 ### 1. Clone the Repo
 
@@ -46,8 +46,8 @@ npm run build
 
 
 
-## 🌟 Credits
+##  Credits
 
-This project was created with ❤️ by [Tarun Kaushik](https://tarunkaushik.vercel.app/).
-If you like it, feel free to ⭐ this repository and share!
+This project was created with  by Shreya Pandey.
+If you like it, feel free to  this repository and share!
 "# Shreya-Pandey-portfolio" 
