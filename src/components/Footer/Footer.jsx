@@ -1,74 +1,88 @@
 import React from "react";
-import { FaFacebook, FaTwitter, FaLinkedin, FaInstagram, FaYoutube } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const Footer = () => {
-  // Smooth scroll function
   const handleScroll = (sectionId) => {
     const section = document.getElementById(sectionId);
+
     if (section) {
       section.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   return (
-    <footer className="text-white py-8 px-[12vw] md:px-[7vw] lg:px-[20vw]">
-      <div className="container mx-auto text-center">
-        {/* Name / Logo */}
-<<<<<<< HEAD
-           <h2 className="text-3xl font-bold text-[#8245ec]">
-  Shreya Pandey
-</h2>
+    <footer className="bg-[#0F0B24] border-t border-[#8245ec]/20 py-10 px-[7vw] text-white">
+      <div className="max-w-7xl mx-auto text-center">
 
-<p className="text-gray-400 mt-2">
-  Software Engineer • Full Stack Developer
-</p>
-=======
-        <h2 className="text-xl font-semibold text-purple-500">Tarun Kaushik</h2>
->>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
+        <h2 className="text-3xl font-bold text-[#8245ec]">
+          Shreya Pandey
+        </h2>
 
-        {/* Navigation Links - Responsive */}
-        <nav className="flex flex-wrap justify-center space-x-4 sm:space-x-6 mt-4">
-          {[
-            { name: "About", id: "about" },
-            { name: "Skills", id: "skills" },
-            { name: "Experience", id: "experience" },
-            { name: "Projects", id: "projects" },
-            { name: "Education", id: "education" },
-          ].map((item, index) => (
-            <button
-              key={index}
-              onClick={() => handleScroll(item.id)}
-              className="hover:text-purple-500 text-sm sm:text-base my-1"
-            >
-              {item.name}
-            </button>
-          ))}
-        </nav>
+        <p className="text-gray-400 mt-2">
+          Software Engineer • Full Stack Developer
+        </p>
 
-        {/* Social Media Icons - Responsive */}
-        <div className="flex flex-wrap justify-center space-x-4 mt-6">
-          {[
-            { icon: <FaTwitter />, link: "https://x.com/Sunil030267" },
-            { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/shreya-pandey-761779283/" },
-            { icon: <FaYoutube />, link: "http://www.youtube.com/@naniaurbabydhriti0821" },
-            
-          ].map((item, index) => (
-            <a
-              key={index}
-              href={item.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-xl hover:text-purple-500 transition-transform transform hover:scale-110"
-            >
-              {item.icon}
-            </a>
-          ))}
+        <div className="flex justify-center flex-wrap gap-6 mt-8">
+
+          <button onClick={() => handleScroll("about")} className="hover:text-[#8245ec]">
+            About
+          </button>
+
+          <button onClick={() => handleScroll("skills")} className="hover:text-[#8245ec]">
+            Skills
+          </button>
+
+          <button onClick={() => handleScroll("experience")} className="hover:text-[#8245ec]">
+            Experience
+          </button>
+
+          <button onClick={() => handleScroll("work")} className="hover:text-[#8245ec]">
+            Projects
+          </button>
+
+          <button onClick={() => handleScroll("education")} className="hover:text-[#8245ec]">
+            Education
+          </button>
+
+          <button onClick={() => handleScroll("contact")} className="hover:text-[#8245ec]">
+            Contact
+          </button>
+
         </div>
 
-        {/* Copyright Text */}
-        <p className="text-sm text-gray-400 mt-6">
-          © 2025 Shreya Pandey. All rights reserved.
+        <div className="flex justify-center gap-8 mt-8 text-2xl">
+
+          <a
+            href="https://github.com/ShreyaPandeycode"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-[#8245ec] transition"
+          >
+            <FaGithub />
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/shreya-pandey-761779283/"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-[#8245ec] transition"
+          >
+            <FaLinkedin />
+          </a>
+
+          <a
+            href="mailto:your-email@gmail.com"
+            className="hover:text-[#8245ec] transition"
+          >
+            <FaEnvelope />
+          </a>
+
+        </div>
+
+        <p className="text-gray-500 mt-8 text-sm">
+          © {new Date().getFullYear()} Shreya Pandey. Built with React & Tailwind CSS.
         </p>
+
       </div>
     </footer>
   );
