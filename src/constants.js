@@ -32,12 +32,18 @@ import netlifyLogo from './assets/tech_logo/netlify.png';
 import vercelLogo from './assets/tech_logo/vercel.png';
 import postgreLogo from './assets/tech_logo/postgre.png';
 import csharpLogo from './assets/tech_logo/csharp.png';
+<<<<<<< HEAD
 import gcLogo from './assets/tech_logo/gc.png';
+=======
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
 
 // Experience Section Logo's
 import scholarrankLogo from './assets/company_logo/scholarrankLogo.jpg';
 import civilmantraLogo from './assets/company_logo/civilmantraLogo.png';
+<<<<<<< HEAD
 import highspringLogo from "./assets/company_logo/highspringLogo.png";
+=======
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
 
 // Education Section Logo's
 import csjmlogo from './assets/education_logo/csjmu.png';
@@ -51,9 +57,13 @@ import webprojectsLogo from "./assets/projects_logo/webprojectsLogo.jpg";
 import financeLogo from "./assets/projects_logo/financeLogo.png";
 import smartbillingLogo from "./assets/projects_logo/smartbillingLogo.png";
 import steamifyLogo from "./assets/projects_logo/steamifyLogo.png";
+<<<<<<< HEAD
 import aarogyagraminLogo from "./assets/projects_logo/aarogyagraminLogo.png";
 import globalConnectLogo from "./assets/projects_logo/globalConnectLogo.jpg";
 import bookMyMovieLogo from "./assets/projects_logo/bookMyMovieLogo.png";
+=======
+
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
 
 
 export const SkillsInfo = [
@@ -73,6 +83,7 @@ export const SkillsInfo = [
       { name: 'Bootstrap', logo: bootstrapLogo },
     ],
   },
+<<<<<<< HEAD
  {
   title: "Backend",
   skills: [
@@ -93,6 +104,26 @@ skills:[
 { name:"TypeScript",logo:typescriptLogo},
 ]
 },
+=======
+  {
+    title: 'Backend',
+    skills: [
+      { name: 'Node JS', logo: nodejsLogo },
+      { name: 'Express JS', logo: expressjsLogo },
+      { name: 'MySQL', logo: mysqlLogo },
+      { name: 'MongoDB', logo: mongodbLogo },
+    ],
+  },
+  {
+    title: 'Languages',
+    skills: [
+      { name: 'C', logo: cLogo },
+      { name: 'Java', logo: javaLogo },
+      { name: 'Python', logo: pythonLogo },
+      { name: 'JavaScript', logo: javascriptLogo },
+    ],
+  },
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
   {
     title: 'Tools',
     skills: [
@@ -103,12 +134,16 @@ skills:[
       { name: 'Vercel', logo: vercelLogo },
       { name: 'Netlify', logo: netlifyLogo },
       { name: 'Figma', logo: figmaLogo },
+<<<<<<< HEAD
 { name: "Prisma ORM", logo: postgreLogo },
 { name: "Google Cloud", logo: gcLogo },
+=======
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
     ],
   },
 ];
 
+<<<<<<< HEAD
 export const experiences = [
   {
     id: 0,
@@ -165,6 +200,41 @@ export const experiences = [
       "Node.js",
       "Git",
       "MongoDB"
+=======
+ export const experiences = [
+  {
+    id: 0,
+    img: scholarrankLogo,
+    role: "Full Stack Developer Intern",
+    company: "ScholarRank AI",
+    date: "June 2025 - September 2025",
+    desc: "Designed and delivered 'Aarogya Gramin', a rural healthcare web platform serving 10,000+ users. Implemented online appointment scheduling, digital health records, and telemedicine support. Built responsive user interfaces using React.js and Tailwind CSS, integrated RESTful APIs, and optimized frontend performance resulting in ~30% faster page load times.",
+    skills: [
+      "React.js",
+      "Tailwind CSS",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "MongoDB",
+      "Git",
+    ],
+  },
+  {
+    id: 1,
+    img: civilmantraLogo,
+    role: "DSA Subject Expert (Academic Content Contributor)",
+    company: "Civil Mantra – Unique Series",
+    date: "July 2025 - October 2025",
+    desc: "Created structured educational content on Data Structures and Algorithms for 1,000+ learners. Delivered video lectures covering arrays, recursion, sorting, and searching. Conducted live problem-solving sessions and collaborated with academic teams to enhance learning outcomes.",
+    skills: [
+      "Data Structures",
+      "Algorithms",
+      "Problem Solving",
+      "Teaching",
+      "C++",
+      "Java",
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
     ],
   },
 ];
@@ -175,9 +245,15 @@ export const experiences = [
       img: csjmlogo,
       school: "CHHATRAPATI SHAHU JI MAHARAJ UNIVERSITY",
       date: "Oct 2022 - Jun 2026",
+<<<<<<< HEAD
       grade: "8.98 CGPA",
       desc: "Pursuing B.Tech in Computer Science with strong foundations in Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Computer Networks.Actively involved in full-stack development projects, internships, open-source contributions, and competitive programming. Qualified GATE 2025 and internal round of Smart India Hackathon (SIH).",
       degree: "Bachelor of Technology (B.Tech) - Computer Science",
+=======
+      grade: "9.08 CGPA",
+      desc: "Pursuing B.Tech in Computer Science with strong foundations in Data Structures and Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Computer Networks.Actively involved in full-stack development projects, internships, open-source contributions, and competitive programming. Qualified GATE 2025 and internal round of Smart India Hackathon (SIH).",
+      degree: "Master of Computer Applications - MCA",
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
     },
       {
     id: 2,
@@ -204,6 +280,7 @@ export const experiences = [
   
  export const projects = [
   {
+<<<<<<< HEAD
     id: 0,
     title: "SmartCheckout AI",
     description:
@@ -304,3 +381,65 @@ export const experiences = [
     webapp: "",
   },
 ];
+=======
+    id: 5,
+    title: "Steamify – Video Chat Application",
+    description:
+      "A real-time video chat application built using WebRTC and the MERN stack. Enabled peer-to-peer video/audio communication with room management, signaling, and authentication features.",
+    image: steamifyLogo,
+    tags: ["WebRTC", "React.js", "Node.js", "MongoDB", "Express.js"],
+    github: "https://github.com/ShreyaPandeycode/steamify-video-chat-app",
+    webapp: "",
+  },
+  {
+    id: 4,
+    title: "Smart Billing System",
+    description:
+      "An AI-powered smart billing system using computer vision for real-time product detection and automated checkout. Integrated object detection models to reduce manual billing and improve checkout efficiency.",
+    image: smartbillingLogo,
+    tags: ["Python", "OpenCV", "Machine Learning", "YOLO"],
+    github: "https://github.com/ShreyaPandeycode/smart_checkout_demo",
+    webapp: "",
+  },
+  {
+    id: 3,
+    title: "AI Finance Tracker",
+    description:
+      "A full-stack personal finance management platform with income and expense analytics. Implemented secure authentication, protected REST APIs, and interactive dashboards for financial insights.",
+    image: financeLogo,
+    tags: ["React.js", "Node.js", "MongoDB", "Express.js", "REST API"],
+    github: "https://github.com/ShreyaPandeycode/personal-Ai-finance-tracker-",
+    webapp: "",
+  },
+  {
+    id: 2,
+    title: "Web Projects Collection",
+    description:
+      "A curated collection of frontend web projects showcasing strong fundamentals in HTML, CSS, and JavaScript. Focuses on responsive design, UI components, and interactive features built through hands-on practice.",
+    image: webprojectsLogo,
+    tags: ["HTML", "CSS", "JavaScript", "Frontend"],
+    github: "https://github.com/ShreyaPandeycode/webprojects",
+    webapp: "",
+  },
+  {
+    id: 1,
+    title: "Simon Play Game",
+    description:
+      "A browser-based interactive memory game inspired by the classic Simon game. Built using JavaScript logic, event handling, and dynamic UI updates to enhance user engagement and cognitive challenge.",
+    image: simonLogo,
+    tags: ["JavaScript", "HTML", "CSS", "Game Logic"],
+    github: "https://github.com/ShreyaPandeycode/simon_play",
+    webapp: "",
+  },
+  {
+    id: 0,
+    title: "AI Varta – AI Chat Application",
+    description:
+      "A full-stack AI-powered chat application enabling real-time conversations with AI. Implemented secure backend APIs, prompt handling, and responsive UI to deliver seamless user interactions.",
+    image: aivartaLogo,
+    tags: ["React.js", "Node.js", "Express.js", "AI", "API", "JavaScript"],
+    github: "https://github.com/ShreyaPandeycode/AI-varta-App",
+    webapp: "",
+  },
+];
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437

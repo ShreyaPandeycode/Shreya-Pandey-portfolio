@@ -14,6 +14,7 @@ const Footer = () => {
     <footer className="text-white py-8 px-[12vw] md:px-[7vw] lg:px-[20vw]">
       <div className="container mx-auto text-center">
         {/* Name / Logo */}
+<<<<<<< HEAD
            <h2 className="text-3xl font-bold text-[#8245ec]">
   Shreya Pandey
 </h2>
@@ -21,6 +22,9 @@ const Footer = () => {
 <p className="text-gray-400 mt-2">
   Software Engineer • Full Stack Developer
 </p>
+=======
+        <h2 className="text-xl font-semibold text-purple-500">Tarun Kaushik</h2>
+>>>>>>> e21f80ed798eeb6d138ff18cb94059532afe3437
 
         {/* Navigation Links - Responsive */}
         <nav className="flex flex-wrap justify-center space-x-4 sm:space-x-6 mt-4">
