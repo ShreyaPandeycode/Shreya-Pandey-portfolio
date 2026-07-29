@@ -2,7 +2,7 @@
 
 A modern, responsive developer portfolio built to showcase my software engineering journey, technical skills, projects, internships, achievements, and professional experience.
 
-🌐 **Live Website:** https://shreya-pandey-01.github.io/Portfolio/
+🌐 **Live Website:** https://shreya-pandey-portfolio-7qz2.vercel.app/
 
 ---
 
