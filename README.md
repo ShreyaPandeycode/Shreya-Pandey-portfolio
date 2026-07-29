@@ -204,13 +204,13 @@ to recruiters and engineering teams.
  Email: work.shreya2728@gmail.com
 
  LinkedIn:
-https://linkedin.com/in/<your-profile>
+https://www.linkedin.com/in/shreya-pandey-761779283/
 
  GitHub:
 https://github.com/ShreyaPandeycode
 
  Portfolio:
-https://shreya-pandey-01.github.io/Portfolio/
+https://shreya-pandey-portfolio-7qz2.vercel.app/
 
 ---
 
